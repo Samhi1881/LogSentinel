@@ -1,0 +1,5 @@
+ip,attack_type
+203.0.113.250,brute_force
+198.51.100.106,sqli_probe
+192.0.2.82,path_traversal
+203.0.113.212,scanner_sweep
